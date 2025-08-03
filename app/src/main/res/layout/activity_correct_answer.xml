@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green_100"
+    tools:context=".CorrectAnswerActivity">
+
+    <ImageView
+        android:id="@+id/congrats_icon"
+        android:src="@drawable/ic_check_circle"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        app:tint="@color/green_700"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp" />
+
+    <TextView
+        android:id="@+id/congrats_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Correct! Great job 🎉"
+        android:textSize="26sp"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/congrats_icon"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true" />
+
+    <ImageView
+        android:id="@+id/badge_icon"
+        android:src="@drawable/badge_star"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/congrats_text"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true" />
+
+    <Button
+        android:id="@+id/backHomeButton"
+        android:layout_width="281dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/badge_icon"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/green_700"
+        android:text="🏠 Back to Home"
+        android:textColor="@android:color/white"
+        android:textSize="25sp" />
+
+</RelativeLayout>

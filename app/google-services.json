@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990260787805",
+    "project_id": "mindspark-2db14",
+    "storage_bucket": "mindspark-2db14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990260787805:android:646a5c67035c0a96baebb4",
+        "android_client_info": {
+          "package_name": "com.example.mindspark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0pQQ4RRNdf0dtsKIUf43fz5_7SpSGGbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
